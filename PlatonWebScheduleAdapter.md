@@ -11,8 +11,6 @@ public func schedule(product: PlatonProduct,
 Чтобы удалить существующее повторяющееся расписание, отправьте запрос POST с указанными ниже параметрами.  
 Результат запроса - URL запрос который содержит ссылку на страницу платежа
 ```swift
-public Call deschedule(
-    @NonNull final PlatonRecurringWeb recurring,
-    @NonNull final PlatonWebCallback callback
-)
+public func deschedule(recurring: PlatonRecurringWeb,
+                      completion: PlatonWebCalback = nil)
 ```
