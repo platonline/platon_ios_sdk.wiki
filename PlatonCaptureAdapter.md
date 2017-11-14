@@ -7,10 +7,9 @@
 * **unsuccess** - не успешный
 * **failure** - ошибка процесса оплаты
 ```swift
-public Call capture(
-    @NonNull final String transactionId,
-    @NonNull final String hash,
-    @Nullable final Float partialAmount,
-    @NonNull final PlatonCaptureCallback callback
-)
+public func capture(transactionId: String,
+                       payerEmail: String,
+                       cardNumber: String,
+                           amount: Float? = nil,
+                       completion: PlatonCalback<PlatonCaptureResponse> = nil)
 ```
