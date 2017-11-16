@@ -13,5 +13,5 @@ let credentials = PlatonCredentials(clientKey: client_key,
                                    clientPass: client_pass,
                                    paymentUrl: payment_url,
                                    termUrl3Ds: term_url_3ds)
-[PlatonSdk](https://github.com/platonline/platon_ios_sdk/wiki/PlatonSDK).config(credendials: credentials)
+PlatonSdk.config(credendials: credentials)
 ````
