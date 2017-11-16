@@ -26,22 +26,22 @@
 * **TERM_URL_3DS** - URL-адрес обратного вызова пользователя 3DS *(требуется, если ваша учетная запись поддерживает 3DSecure)*
 
 Для инициализации SDK ви можете использовать два способа:  
-* С помошю .plist файла. Загрузите и заполните [Platon-info.plist] файл. Затем при старте вашего аппикейшина или перед запуском перого метода SDK запусьтье следующий код:
+* С помощью .plist файла. Загрузите и заполните [Platon-info.plist] файл. Затем при старте вашего аппликейшина или перед запуском первого метода SDK запустите следующий код:
 ````swift
 PlatonSDK.config()
 ````  
-* С помощю класа [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Боле детально описано здесть [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Инициализируйте SDK при старте вашего аппикейшина или перед запуском перого метода SDK.
+* С помощью класса [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Более детально описано здесь [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Инициализируйте SDK при старте вашего аппликейшина или перед запуском первого метода SDK.
 
 **2.** Робота с SDK для клиентов, которые поддерживают PCI DSS сертификацию
 
-Для тово чтоби работать с SDK для POST используйте клас *PlatonPostPayment*. Далее визовите нужниое поле которе соответствует типу вашего действия *(sale, capture, transaction, ...)* и вызовите нужний метод:
+Используйте класс *PlatonPostPayment*. Далее выберите нужное поле которое соответствует типу вашего действия *(sale, capture, transaction, ...)* и вызовите нужный метод:
 ````swift
 PlatonPostPayment.transaction.getTransStatus(...)
 ````
 
 **3.** Робота с SDK для клиентов которые не поддерживают PCI DSS сертификацию
 
-Используйте клас *PlatonPostPayment*. Далее визовите нужниое поле которе соответствует типу вашего действия *(sale, oneClickSale, recurring, ...)* и вызовите нужний метод:
+Используйте класс *PlatonWebPayment*. Далее выберите нужное поле которое соответствует типу вашего действия *(sale, oneClickSale, recurring, ...)* и вызовите нужный метод:
 ````swift
 PlatonWebPayment.oneClickSale.sale(...)
 ````
