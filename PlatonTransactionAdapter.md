@@ -10,7 +10,7 @@ public func getTransStatus(transactionId: String,
                               completion: PlatonCalback<PlatonResponse<PlatonTransactionStatus>> = nil)
 ```
 
-</br>
+<br/>
 
 Получает всю историю транзакций по заказу
 
