@@ -32,14 +32,14 @@ PlatonSDK.config()
 ````  
 * С помощю класа [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Боле детально описано здесть [PlatonCredentials](https://github.com/platonline/platon_ios_sdk/wiki/PlatonCredentials). Инициализируйте SDK при старте вашего аппикейшина или перед запуском перого метода SDK.
 
-2. Робота с SDK для клиентов, которые поддерживают PCI DSS сертификацию
+*2.* Робота с SDK для клиентов, которые поддерживают PCI DSS сертификацию
 
 Для тово чтоби работать с SDK для POST используйте клас *PlatonPostPayment*. Далее визовите нужниое поле которе соответствует типу вашего действия *(sale, capture, transaction, ...)* и вызовите нужний метод:
 ````swift
 PlatonPostPayment.transaction.getTransStatus(...)
 ````
 
-3. Робота с SDK для клиентов которые не поддерживают PCI DSS сертификацию
+*3.* Робота с SDK для клиентов которые не поддерживают PCI DSS сертификацию
 
 Используйте клас *PlatonPostPayment*. Далее визовите нужниое поле которе соответствует типу вашего действия *(sale, oneClickSale, recurring, ...)* и вызовите нужний метод:
 ````swift
