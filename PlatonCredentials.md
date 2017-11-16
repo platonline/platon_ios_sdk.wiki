@@ -1,12 +1,20 @@
-####  Class which holds all Platon credentials which was passed from **PlatonSdk.config(...)** methods
 ````swift
-public let clientKey: String // Unique key to identify the account in Payment Platform (used as request parameter)
-public let clientPass: String // Password for Client authentication in Payment Platform (used for calculating hash parameter)
-public let paymentUrl: String // URL to request the Payment Platform
-public let termUrl3Ds: String? // URL to which Customer should be returned after 3D-Secure. This field is (Required) when your account support 3DSecure (string up to 1024 symbols)
+public let clientKey: String // Уникальный ключ для идентификации учетной записи в платежной платформе
+public let clientPass: String // Пароль для аутентификации клиента в платежной платформе
+public let paymentUrl: String // URL-адрес для запроса платежной платформы
+public let termUrl3Ds: String? // URL-адрес, по которому клиент должен быть возвращен после 3DSecure проверки. Это поле обязательно, если ваша учетная запись поддерживает 3DSecure
 ````
 
-Provide Platon SDK credentials and store them here
+Используйте этот инициализатор для создания объекта PlatonCredentials и используйте его для инициализации SDK
 ````swift
 init(clientKey: String, clientPass: String, paymentUrl: String, termUrl3Ds: String? = nil)
+````
+
+Пример:
+````swift
+let credentials = PlatonCredentials(clientKey: client_key,
+                                   clientPass: client_pass,
+                                   paymentUrl: payment_url,
+                                   termUrl3Ds: term_url_3ds)
+PlatonSdk.config(credendials: credentials)
 ````
