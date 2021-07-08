@@ -7,5 +7,5 @@ public func sale(productSales: [PlatonProductSale]? = nil,
                       orderId: String,
                  payerWebSale: PlatonPayerWebSale? = nil,
                    additional: PlatonWebSaleAdditional,
-                   completion: PlatonWebCalback = nil)
+                   completion: PlatonWebCalback<PlatonResponse<String>> = nil)
 ```
