@@ -6,6 +6,6 @@
 public func recurringSale(productRecurring: PlatonProductRecurring,
                                  recurring: PlatonRecurringWeb,
                                 additional: PlatonWebAdditional? = nil,
-                                completion: PlatonWebCalback = nil)
+                                completion: PlatonWebCalback<PlatonResponse<String>> = nil)
 )
 ```
