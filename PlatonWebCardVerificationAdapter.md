@@ -5,11 +5,11 @@
 Результат запроса - URL запрос который содержит ссылку на страницу оплаты
 ```swift
  public func verify(productSales: [PlatonProductSale]? = nil,
-                       successUrl: String,
-                       orderId: String,
+                      successUrl: String,
+                         orderId: String,
                        req_token: String,
-                       payerWebSale: PlatonPayerWebSale? = nil,
-                       additional: PlatonWebSaleAdditional,
-                       verificationAdditional: PlatonWebVerificationAdditional,
-                       completion: PlatonWebCalback<PlatonResponse<String>> = nil)
+                    payerWebSale: PlatonPayerWebSale? = nil,
+                      additional: PlatonWebSaleAdditional,
+          verificationAdditional: PlatonWebVerificationAdditional,
+                      completion: PlatonWebCalback<PlatonResponse<String>> = nil)
 ```
