@@ -5,6 +5,9 @@
 Для клиентов которые не поддерживают PCI DSS сертификацию сделаны следующие адаптеры:
 
 * [PlatonWebSaleAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebSaleAdapter) - API-адаптер для создания транзакции захвата в платформе веб-платежей
+* [PlatonWebCardVerificationAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebCardVerificationAdapter) - API-адаптер для верификации (Подтверждение личности владельца карты и получение токенов rc_token и card_token для последующих выплат и списаний)
+* [PlatonWebC2AAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebC2AAdapter) - API-адаптер для погашении клиентами кредитных организаций используя пониженный тариф по Дебету.
+* [PlatonWebC2AOneClickAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebC2AOneClickAdapter) - API-адаптер для погашении клиентами кредитных организаций используя пониженный тариф по Дебету. Со стороны плательщика проводится упрощенная оплата с вводом только CVV.
 * [PlatonWebOneClickSaleAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebOneClickSaleAdapter) - API-адаптер для процедур интеграции и использование протокола "Оплата в Один Клик" для продавцов электронной коммерции
 * [PlatonWebScheduleAdapter](https://github.com/platonline/platon_ios_sdk/wiki/PlatonWebScheduleAdapter) - API-адаптер для создания подписки по графику в платформе веб-платежей.
 Если учетная запись клиента поддерживает повторяющиеся операции, клиент будет получать специальные ссылки, чтобы запрос POST со специальными параметрами который должен быть отправлен для управления периодическими платежами на основе расписания
